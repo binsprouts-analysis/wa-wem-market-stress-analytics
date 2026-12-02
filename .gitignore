@@ -1,0 +1,21 @@
+# Raw AEMO source data (large; obtain/download separately)
+data/raw/*
+!data/raw/README.md
+
+# Local Power BI working file
+*.pbix
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials / environment files
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
